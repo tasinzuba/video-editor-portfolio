@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0a0a0a;
+  --foreground: #ffffff;
+  --accent-pink: #FF3E9B;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-accent-pink: var(--accent-pink);
+  --font-sans: var(--font-poppins);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-poppins);
+}
+
+@layer utilities {
+  .text-accent {
+    @apply text-[#FF3E9B];
+  }
+
+  .bg-accent {
+    @apply bg-[#FF3E9B];
+  }
+
+  .border-accent {
+    @apply border-[#FF3E9B];
+  }
+}
